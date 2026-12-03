@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "dependencies": {
-    "vercel": "64.5.0"
+    "vercel": "68.3.0"
   },
   "overrides": {
     "@vercel/container@19.1.3": {
